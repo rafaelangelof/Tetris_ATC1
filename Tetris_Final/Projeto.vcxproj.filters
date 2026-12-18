@@ -1,0 +1,155 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Arquivos de Origem">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Arquivos de Cabeçalho">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Arquivos de Recurso">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Arquivos de Cabeçalho\FSM">
+      <UniqueIdentifier>{593a375d-c7b0-4042-a387-1a0bfb9a0617}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Arquivos de Cabeçalho\UI">
+      <UniqueIdentifier>{03ea27f8-32c4-44cf-9ffc-9da4310861a0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Arquivos de Cabeçalho\Lógica">
+      <UniqueIdentifier>{5b8ac82a-f104-4e49-becd-8d04b19fde17}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="EstadoJogar.cpp">
+      <Filter>Arquivos de Cabeçalho\FSM</Filter>
+    </ClCompile>
+    <ClCompile Include="EstadoMenu.cpp">
+      <Filter>Arquivos de Cabeçalho\FSM</Filter>
+    </ClCompile>
+    <ClCompile Include="Jogo.cpp">
+      <Filter>Arquivos de Cabeçalho\FSM</Filter>
+    </ClCompile>
+    <ClCompile Include="BaseUI.cpp">
+      <Filter>Arquivos de Cabeçalho\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Tabuleiro.cpp">
+      <Filter>Arquivos de Cabeçalho\Lógica</Filter>
+    </ClCompile>
+    <ClCompile Include="main.cpp">
+      <Filter>Arquivos de Cabeçalho</Filter>
+    </ClCompile>
+    <ClCompile Include="Soundtrack.cpp">
+      <Filter>Arquivos de Cabeçalho\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="Score.cpp">
+      <Filter>Arquivos de Cabeçalho\Lógica</Filter>
+    </ClCompile>
+    <ClCompile Include="EstadoGameOver.cpp">
+      <Filter>Arquivos de Cabeçalho\FSM</Filter>
+    </ClCompile>
+    <ClCompile Include="PecaUI.cpp">
+      <Filter>Arquivos de Cabeçalho\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="MenuUI.cpp">
+      <Filter>Arquivos de Cabeçalho\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="TabuleiroUI.cpp">
+      <Filter>Arquivos de Cabeçalho\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="ScoreUI.cpp">
+      <Filter>Arquivos de Cabeçalho\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="GameOverUI.cpp">
+      <Filter>Arquivos de Cabeçalho\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="JogoUI.cpp">
+      <Filter>Arquivos de Cabeçalho\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="Peca.cpp">
+      <Filter>Arquivos de Cabeçalho\Lógica</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="EstadoJogar.h">
+      <Filter>Arquivos de Cabeçalho\FSM</Filter>
+    </ClInclude>
+    <ClInclude Include="EstadoMenu.h">
+      <Filter>Arquivos de Cabeçalho\FSM</Filter>
+    </ClInclude>
+    <ClInclude Include="Estado.h">
+      <Filter>Arquivos de Cabeçalho\FSM</Filter>
+    </ClInclude>
+    <ClInclude Include="Jogo.h">
+      <Filter>Arquivos de Cabeçalho\FSM</Filter>
+    </ClInclude>
+    <ClInclude Include="BaseUI.h">
+      <Filter>Arquivos de Cabeçalho\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="Peça.h">
+      <Filter>Arquivos de Cabeçalho\Lógica</Filter>
+    </ClInclude>
+    <ClInclude Include="PeçaI.h">
+      <Filter>Arquivos de Cabeçalho\Lógica</Filter>
+    </ClInclude>
+    <ClInclude Include="PeçaJ.h">
+      <Filter>Arquivos de Cabeçalho\Lógica</Filter>
+    </ClInclude>
+    <ClInclude Include="PeçaL.h">
+      <Filter>Arquivos de Cabeçalho\Lógica</Filter>
+    </ClInclude>
+    <ClInclude Include="PeçaO.h">
+      <Filter>Arquivos de Cabeçalho\Lógica</Filter>
+    </ClInclude>
+    <ClInclude Include="PeçaS.h">
+      <Filter>Arquivos de Cabeçalho\Lógica</Filter>
+    </ClInclude>
+    <ClInclude Include="PeçaT.h">
+      <Filter>Arquivos de Cabeçalho\Lógica</Filter>
+    </ClInclude>
+    <ClInclude Include="PeçaZ.h">
+      <Filter>Arquivos de Cabeçalho\Lógica</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Tabuleiro.h">
+      <Filter>Arquivos de Cabeçalho\Lógica</Filter>
+    </ClInclude>
+    <ClInclude Include="Position.h">
+      <Filter>Arquivos de Cabeçalho\Lógica</Filter>
+    </ClInclude>
+    <ClInclude Include="Soundtrack.h">
+      <Filter>Arquivos de Cabeçalho\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="Score.h">
+      <Filter>Arquivos de Cabeçalho\Lógica</Filter>
+    </ClInclude>
+    <ClInclude Include="EstadoGameOver.h">
+      <Filter>Arquivos de Cabeçalho\FSM</Filter>
+    </ClInclude>
+    <ClInclude Include="PecaUI.h">
+      <Filter>Arquivos de Cabeçalho\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="JogoUI.h">
+      <Filter>Arquivos de Cabeçalho\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="TabuleiroUI.h">
+      <Filter>Arquivos de Cabeçalho\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="ScoreUI.h">
+      <Filter>Arquivos de Cabeçalho\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="MenuUI.h">
+      <Filter>Arquivos de Cabeçalho\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="GameOverUI.h">
+      <Filter>Arquivos de Cabeçalho\UI</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="highscore.txt">
+      <Filter>Arquivos de Cabeçalho\FSM</Filter>
+    </Text>
+  </ItemGroup>
+</Project>
